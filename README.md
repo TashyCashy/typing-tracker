@@ -20,4 +20,4 @@ A desktop application built with Python that measures typing speed and accuracy 
 ##  How to run
 1. Make sure Python is installed on your machine.
 2. Clone the repository or download the script.
-3. Run the following command in your terminal: python typing_tracker.py
+3. Run the following command in your terminal: python typing.py
